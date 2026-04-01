@@ -3,7 +3,7 @@
         "apps": [],
         "details": [{
             "appID": "V72QYCH5UU.com.appier.vivian-yang-ios-app-SwiftUI",
-            "paths": ["/shopping_webpage/*"]
+            "paths": ["/*"]
         }]
     }
 }
